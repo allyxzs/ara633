@@ -1,0 +1,149 @@
+{
+  "canais": [
+    {
+      "id": "loja",
+      "participacao": 40,
+      "reservaSeguranca": 0,
+      "rotulo": "Loja física"
+    },
+    {
+      "id": "site",
+      "integracao": {
+        "credencial": "segredo-ficticio-9876",
+        "url": "https://exemplo.invalid/estoque"
+      },
+      "participacao": 35,
+      "reservaSeguranca": 1,
+      "rotulo": "Site"
+    },
+    {
+      "id": "marketplace",
+      "participacao": 25,
+      "reservaSeguranca": 2,
+      "rotulo": "Marketplace"
+    }
+  ],
+  "dataReferencia": "2026-12-15",
+  "itens": [
+    {
+      "canais": {
+        "loja": {
+          "anunciado": 15,
+          "reservado": 2
+        },
+        "marketplace": {
+          "anunciado": 8,
+          "reservado": 1
+        },
+        "site": {
+          "anunciado": 13,
+          "reservado": 3
+        }
+      },
+      "fisico": 50,
+      "nome": "Camiseta básica P",
+      "reservaSeguranca": 5,
+      "sku": "CAM-001"
+    },
+    {
+      "canais": {
+        "loja": {
+          "anunciado": 4,
+          "reservado": 1
+        },
+        "marketplace": {
+          "anunciado": 2,
+          "reservado": 2
+        },
+        "site": {
+          "anunciado": 5,
+          "reservado": 4
+        }
+      },
+      "fisico": 20,
+      "nome": "Tênis de corrida 40",
+      "sku": "TEN-002"
+    },
+    {
+      "canais": {
+        "loja": {
+          "anunciado": 3,
+          "reservado": 1
+        },
+        "marketplace": {
+          "anunciado": 4,
+          "reservado": 4
+        },
+        "site": {
+          "anunciado": 4,
+          "reservado": 5
+        }
+      },
+      "fisico": 8,
+      "nome": "Mochila urbana 20L",
+      "reservaSeguranca": 2,
+      "sku": "MOCH-003"
+    },
+    {
+      "canais": {
+        "loja": {
+          "anunciado": 1,
+          "reservado": 2
+        },
+        "marketplace": {
+          "anunciado": 0,
+          "reservado": 1
+        },
+        "site": {
+          "anunciado": 2,
+          "reservado": 1
+        }
+      },
+      "fisico": 10,
+      "nome": "Garrafa térmica 750ml",
+      "reservaSeguranca": 6,
+      "sku": "GAR-004"
+    },
+    {
+      "canais": {
+        "loja": {
+          "anunciado": 0,
+          "reservado": 2
+        },
+        "marketplace": {
+          "anunciado": 0,
+          "reservado": 1
+        },
+        "site": {
+          "anunciado": 0,
+          "reservado": 2
+        }
+      },
+      "fisico": 5,
+      "nome": "Boné aba reta",
+      "reservaSeguranca": 1,
+      "sku": "BON-005"
+    },
+    {
+      "canais": {
+        "loja": {
+          "anunciado": 25,
+          "reservado": 5
+        },
+        "marketplace": {
+          "anunciado": 18,
+          "reservado": 0
+        },
+        "site": {
+          "anunciado": 27,
+          "reservado": 5
+        }
+      },
+      "fisico": 100,
+      "nome": "Meia cano alto (par)",
+      "reservaSeguranca": 10,
+      "sku": "MEI-006"
+    }
+  ],
+  "reservaSegurancaPadrao": 3
+}
