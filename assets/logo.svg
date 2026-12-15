@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 633: três vãos de prateleira de almoxarifado com caixas etiquetadas">
+  <rect width="240" height="240" rx="18" fill="#ddd2b8"/>
+  <!-- montantes de aço dos três vãos -->
+  <rect x="24" y="34" width="10" height="168" fill="#46617a"/>
+  <rect x="82" y="34" width="10" height="168" fill="#46617a"/>
+  <rect x="140" y="34" width="10" height="168" fill="#46617a"/>
+  <rect x="206" y="34" width="10" height="168" fill="#46617a"/>
+  <!-- caixas de papelão etiquetadas -->
+  <g fill="#c69a63" stroke="#8a6535" stroke-width="3">
+    <rect x="38" y="52" width="40" height="34"/>
+    <rect x="96" y="52" width="40" height="34"/>
+    <rect x="154" y="52" width="48" height="34"/>
+    <rect x="38" y="112" width="40" height="34"/>
+    <rect x="96" y="112" width="40" height="34"/>
+    <rect x="154" y="112" width="48" height="34"/>
+  </g>
+  <g fill="#fdfaf0" stroke="#b3a888">
+    <rect x="44" y="62" width="28" height="14"/>
+    <rect x="102" y="62" width="28" height="14"/>
+    <rect x="164" y="62" width="28" height="14"/>
+    <rect x="44" y="122" width="28" height="14"/>
+    <rect x="102" y="122" width="28" height="14"/>
+    <rect x="164" y="122" width="28" height="14"/>
+  </g>
+  <!-- longarinas laranja -->
+  <rect x="20" y="90" width="200" height="10" fill="#c95f24" stroke="#8f3f12" stroke-width="2"/>
+  <rect x="20" y="150" width="200" height="10" fill="#c95f24" stroke="#8f3f12" stroke-width="2"/>
+  <rect x="20" y="196" width="200" height="10" fill="#c95f24" stroke="#8f3f12" stroke-width="2"/>
+  <!-- ponte entre os vãos: a seta de sincronização -->
+  <path d="M58 176 H182" stroke="#a31621" stroke-width="5" fill="none"/>
+  <path d="M168 166 L184 176 L168 186" stroke="#a31621" stroke-width="5" fill="none"/>
+  <path d="M72 166 L56 176 L72 186" stroke="#a31621" stroke-width="5" fill="none"/>
+</svg>
